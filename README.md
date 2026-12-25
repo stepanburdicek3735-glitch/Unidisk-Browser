@@ -18,12 +18,19 @@ Download: **https://github.com/stepanburdicek3735-glitch/Unidisk-Browser/release
 - Requires PolicyKit authorization for Linux storage operations
 - Formatting and partition editing are intentionally excluded
 
-## Arch Linux
+## Install on Arch Linux
+
+Download the ZIP, extract it, then run:
 
 ```bash
 sudo pacman -S gtk4 libadwaita python-gobject udisks2
-cd /home/realbadman/Projects
-PYTHONPATH=src python -m arch_drive_manager.app
+./install.sh
+```
+
+Unidisk will be added to the application menu. You can also launch it with:
+
+```bash
+unidisk-file-browser
 ```
 
 ## Windows
@@ -37,12 +44,3 @@ python -m arch_drive_manager.app
 ```
 
 On Windows, the app discovers mounted drives and browses them directly. Mount, unmount, and eject operations remain managed by Windows.
-
-## Development
-
-```bash
-python -m py_compile src/arch_drive_manager/app.py
-PYTHONPATH=src python -m arch_drive_manager.app
-```
-
-The VS Code task is **Run Unidisk File Browser**.

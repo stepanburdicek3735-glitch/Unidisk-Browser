@@ -1,2 +1,2 @@
 #!/bin/sh
-exec python3 -m arch_drive_manager.app
+PYTHONPATH="$HOME/.local/share/unidisk-file-browser/src${PYTHONPATH:+:$PYTHONPATH}" exec python3 -m arch_drive_manager.app

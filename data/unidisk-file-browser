@@ -1,0 +1,7 @@
+#!/bin/sh
+
+if [ -d "$HOME/.local/share/unidisk-file-browser/src" ]; then
+    PYTHONPATH="$HOME/.local/share/unidisk-file-browser/src${PYTHONPATH:+:$PYTHONPATH}" exec python3 -m arch_drive_manager.app
+fi
+
+PYTHONPATH="/usr/share/unidisk-file-browser/src${PYTHONPATH:+:$PYTHONPATH}" exec python3 -m arch_drive_manager.app

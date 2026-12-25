@@ -4,6 +4,6 @@ Comment=Browse files and manage storage devices
 Exec=unidisk-file-browser
 Terminal=false
 Type=Application
-Categories=System;
+Categories=System;FileManager;
 Icon=io.github.unidisk.browser
 StartupNotify=true
