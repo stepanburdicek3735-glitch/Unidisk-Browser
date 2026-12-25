@@ -4,11 +4,9 @@ A native GTK4/libadwaita file browser for **Arch Linux** and **Windows**.
 
 ## Website
 
-GitHub Pages address:
+GitHub Pages: **https://stepanburdicek3735-glitch.github.io/Unidisk-Browser/**
 
-**https://unidiskbrowser.github.io/unidisk-file-browser/**
-
-The included Pages workflow deploys the `docs/` directory automatically on pushes to `main`.
+Download: **https://github.com/stepanburdicek3735-glitch/Unidisk-Browser/releases/latest**
 
 ## Features
 
