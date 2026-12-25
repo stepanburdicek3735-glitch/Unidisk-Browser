@@ -1,0 +1,12 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run Unidisk File Browser",
+      "type": "shell",
+      "command": "PYTHONPATH=${workspaceFolder}/src python -m arch_drive_manager.app",
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": []
+    }
+  ]
+}

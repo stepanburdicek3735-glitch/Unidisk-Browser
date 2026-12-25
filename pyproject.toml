@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unidisk-file-browser"
+version = "0.1.0"
+description = "A GTK4/libadwaita file browser for Arch Linux and Windows"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+unidisk-file-browser = "arch_drive_manager.app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
